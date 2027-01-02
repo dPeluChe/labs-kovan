@@ -1,4 +1,7 @@
-# Kovan
+# Kovan (piloto)
+
+> **Piloto reemplazado por `kovan-app` y `kovan-backend`. Sin mantenimiento:** no recibe funciones nuevas ni arreglos.
+> Queda como referencia de lo que se hizo entre 2025 y 2026.
 
 Aplicación de gestión familiar todo-en-uno: organiza salud, finanzas, viajes,
 regalos, recetas, mascotas, documentos y mucho más, con un asistente IA y un
